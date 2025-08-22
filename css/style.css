@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: wheat;
+}
+.titulo{
+    color: #000000;
+    background-color: #f4f9af;
+    padding: 15px;
+    font-size: 35px;
+    margin-block: 30px ;
+    text-align: center;
+}
+.paragrafo2{
+    margin-block: 5px ;
+}
+.final{
+    text-align: center;
+    color: #000000;
+    background-color: #f4f9af;
+    font-size: 15px;
+    padding: 5px;
+}
